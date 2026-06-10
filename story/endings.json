@@ -1,0 +1,28 @@
+{
+  "endings": {
+    "patriotism_path": {
+      "id": "ending_a",
+      "name": "I Am Proud of My Nation",
+      "condition": "patriotism_high",
+      "title": "Ending A — I Am Proud of My Nation",
+      "content": "8th November 2022. Her birthday. The day Sandhiya turned fifteen.\n\nThe courtroom was full — international representatives, legal authorities, officials from countries she had only read about. Pakistan presented their claim with documents, arguments, careful words.\n\nShe was born on their land, they said. She belonged to them.\n\nThen they were given one hour alone with her.\n\nThey showed her records. Claims. And then they went deeper.\n\n\"Your parents chose their country over you.\"\n\"They didn't think about your life.\"\n\"You were just a responsibility they left behind.\"\n\nEach word was sharp. Carefully chosen. Meant to break her.\n\nShe listened. She said nothing.\n\nWhen she walked back into the courtroom, every eye was on her. Every country. Every official. The judge looked at her directly.\n\n\"Do you accept their claim?\"\n\nHer vision blurred for a second. Her hands trembled slightly.\n\nBut then — her parents. Her brothers. Her childhood. Every lesson. Every love she had received.\n\nShe stood straight. Lifted her head.\n\n\"I am proud of my nation,\" she said.\n\n\"My nation is India.\"\n\nHer voice wasn't loud. But it was steady. Clear. Unbreakable.\n\nThe verdict was given. Sandhiya was officially recognized as an Indian citizen. The case was closed — not just legally, but emotionally.\n\nHer parents' bravery was acknowledged. Their sacrifice honored. Their daughter — recognized.\n\nShe stepped forward. Not as a protected child of the army. But as an individual, carrying two families, two sacrifices, one unshakeable identity.",
+      "ending_note": "You honored the sacrifice. Identity is not just where you are born — it is what you choose to carry."
+    },
+    "grief_path": {
+      "id": "ending_b",
+      "name": "My Home Was Never a Lie",
+      "condition": "grief_high",
+      "title": "Ending B — My Home Was Never a Lie",
+      "content": "She sat in the conference room for a long time after the session ended.\n\nThe Pakistan officials had said: your parents chose their country over you.\n\nShe thought about that.\n\nShe thought about her father throwing himself at the soldiers so Shiva could reach the river. She thought about her mother holding her for those last few seconds. She thought about Shiva and Raasya, who had never had a child of their own, building an entire world for a girl who wasn't legally even theirs.\n\nThey didn't choose the country over her.\n\nThey chose her — in every possible way a person can choose someone.\n\nWhen the judge asked her question, Sandhiya's answer didn't come from pride. It came from something quieter and more permanent.\n\n\"My nation is India,\" she said. \"But more than that — my home is the people who raised me.\"\n\nThe courtroom went silent at the addition. Then slowly, carefully, the verdict came: Indian citizen.\n\nA new condition followed — she would leave the army base. Live as a normal citizen. Build her own life.\n\nShe stood at the gates of the base one last time. Every wall. Every face. Every brother who had taught her, fed her, been broken for her.\n\nShe smiled — not from happiness alone.\n\nFrom grief that had been held long enough to become something solid.\n\nMy home was never a lie.\n\nThis is my family.\n\nShe walked forward.",
+      "ending_note": "You sat with the grief honestly. That is how Sandhiya found her real strength."
+    },
+    "identity_path": {
+      "id": "ending_c",
+      "name": "She Carried Them All",
+      "condition": "identity_high",
+      "title": "Ending C — She Carried Them All",
+      "content": "The Pakistan officials spent an hour trying to fracture her sense of self. They did not know that her sense of self was not a single, fragile thing.\n\nIt was layered.\n\nIt was the river her father died in. The cloth she was wrapped in. Shiva's arms in the current. Raasya's hands learning to braid her hair. Soldiers who called her little sister. An exam result with the wrong name that cracked open the truth.\n\nWhen she walked back into the courtroom, she wasn't walking in as a girl who had just learned who she was.\n\nShe was walking in as someone who had always known, on some deep level — she was made of many people.\n\n\"My nation is India,\" she said, when the judge asked.\n\nBut in her heart, the full answer was longer:\n\nI am Colonel Shreya Shergill's courage. I am Captain Vinay Shergill's sacrifice. I am Shiva's hands in the river and Raasya's patient love and every soldier who said 'they went home' to protect me.\n\nI am all of it.\n\nThe verdict came. Indian citizen. The case: closed.\n\nThe new condition: leave the base. Live in the world. Build her own life with her own hands.\n\nShe stood outside for the last time, watching the lights of the camp she had always known.\n\nThen she turned toward the unfamiliar dark.\n\nAnd she walked into it — not afraid. Not alone. But layered with everyone who had ever loved her.\n\nCarrying all of them forward.",
+      "ending_note": "Identity is never just one thing. Sandhiya found the strength to hold all of it at once."
+    }
+  }
+}

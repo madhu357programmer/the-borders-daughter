@@ -1,0 +1,17 @@
+{
+  "id": 4,
+  "title": "The Army Base Was Her Whole World",
+  "content": "Sandhiya grew up inside the army base.\n\nTo her, that was the entire world.\n\nShiva was her father. Raasya was her mother. The soldiers around her were her brothers. Senior officers were her uncles. Every man and woman in that camp was emotionally attached to her — she wasn't just a child. She was hope, memory, and a living piece of sacrifice.\n\nShe was homeschooled. Trained in sports, fitness, survival. Her vacations were between army camps across India — reserved forests, high mountains, remote bases. Places most people would never see.\n\nShe never truly knew the civilian world.\n\nAs she grew older, she was exposed — carefully — to certain missions. Small tasks. Technical support. She learned quickly. Observed silently. Understood more than most children ever would.\n\nSome of her brothers would leave for the border.\n\nSome would return.\n\nSome wouldn't.\n\nWhenever she asked about those who didn't come back, the others would say gently:\n\n\"They went home.\"\n\n\"They got a chance to meet God.\"\n\nAnd she accepted it — with a pure heart.\n\nShe used to tell their stories proudly. Brave officers. Sacrifice. Courage. She spoke of them like heroes she had read about in books.\n\nShe did not know they were her own parents.\n\nThen came 3rd June 2022. Her 10th board exam results.",
+  "choices": [
+    {
+      "text": "Feel proud — she became exactly who they hoped she would.",
+      "next": 5,
+      "scores": { "identity": 2, "grief": 0, "patriotism": 3 }
+    },
+    {
+      "text": "Feel the ache — all that love, and she never knew the full truth.",
+      "next": 5,
+      "scores": { "identity": 3, "grief": 2, "patriotism": 1 }
+    }
+  ]
+}

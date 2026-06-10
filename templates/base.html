@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}The Border's Daughter{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <div class="page-wrapper">
+    <nav class="nav">
+      <a href="{{ url_for('index') }}" class="nav-title">The Border's Daughter</a>
+      <div class="nav-links">
+        <a href="{{ url_for('index') }}">Home</a>
+        <a href="{{ url_for('analytics') }}">Analytics</a>
+      </div>
+    </nav>
+    {% block content %}{% endblock %}
+    <footer class="footer">
+      <p>An interactive story by its author &nbsp;·&nbsp; Built with Flask + NLP</p>
+    </footer>
+  </div>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

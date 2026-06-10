@@ -1,0 +1,17 @@
+{
+  "id": 5,
+  "title": "Her Father's Name Was Wrong",
+  "content": "10:00 AM. The results appeared.\n\nSandhiya smiled — happy, proud — for just a fraction of a second.\n\nThen she noticed something.\n\nHer name was correct. Her roll number was correct.\n\nBut her father's name… was wrong.\n\nShe rushed to her parents.\n\n\"Mom! There's an error in my result. My father's name is wrong. We should mail them immediately — this could affect my future!\"\n\nBut on the other side… everyone was silent.\n\nHer mother. Her father. The soldiers nearby.\n\nTheir faces didn't match her urgency.\n\nThey looked shocked. Afraid. Almost broken.\n\nThey sent her to the temple. Told her to pray, to be thankful for her marks. One of her brothers followed quietly — ordered to keep her there for an hour.\n\nAn hour that felt normal to her.\n\nBut somewhere else, everything was changing.\n\nThe higher command had contacted the court. The decision came back:\n\nShe must be told the truth.\n\nHer mother trembled. \"She will break. She has built her entire world around us. If we tell her now… her whole life will collapse.\"\n\nBut there was no choice.\n\nAfter the hour, Sandhiya was taken to a high-security government building she had never seen. A large conference hall. Serious faces. Seven people seated inside, including her.\n\nPiece by piece, they told her everything.",
+  "choices": [
+    {
+      "text": "\"Stop. I don't want to hear any more.\" — Protect yourself from the next words.",
+      "next": 6,
+      "scores": { "grief": 3, "identity": 1, "patriotism": 0 }
+    },
+    {
+      "text": "\"Tell me everything. All of it.\" — Face it completely.",
+      "next": 6,
+      "scores": { "grief": 2, "identity": 3, "patriotism": 2 }
+    }
+  ]
+}

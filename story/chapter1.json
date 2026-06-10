@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "title": "The Girl in the Dim Light",
+  "content": "A half-eaten pizza. An open bottle of Coca-Cola. The flickering glow of an old Tamil movie — Samudharam — dancing across her eyes.\n\nSandhiya sat alone in her living room.\n\nBut her mind wasn't here.\n\nShe was somewhere far back — inside a memory that wasn't entirely hers. A memory told to her in pieces, by careful voices, in a conference room that smelled of floor polish and old paper.\n\nHer parents had been officers in the Indian Army. Her mother, Colonel Shreya Shergill. Her father, Captain Vinay Shergill. Their families had refused the marriage. They had chosen each other anyway.\n\nWhen her mother was nine months pregnant, the army camp was their home. The soldiers celebrated her baby shower like a festival — laughter, warmth, noise that bounced off concrete walls and came back softer.\n\nThen came the call from Pakistan.\n\nA high-level discussion. Border tensions in Kashmir. They specifically requested three representatives: her mother, her father, and their closest friend.\n\nEveryone in the camp opposed it.\n\n\"How can you go in this condition?\" they asked her mother.\n\nHer mother stood firm.\n\n\"My child understands strength,\" she said quietly. \"Nothing will happen to us.\"\n\nThey went.",
+  "choices": [
+    {
+      "text": "\"They should never have gone.\" — Feel the weight of the decision.",
+      "next": 2,
+      "scores": { "grief": 2, "identity": 1, "patriotism": 0 }
+    },
+    {
+      "text": "\"She was brave. She was right to go.\" — Honor her mother's courage.",
+      "next": 2,
+      "scores": { "grief": 0, "identity": 1, "patriotism": 3 }
+    }
+  ]
+}

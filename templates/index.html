@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}The Border's Daughter — An Interactive Story{% endblock %}
+
+{% block content %}
+<section class="hero fade-up">
+  <span class="hero-eyebrow">An Interactive Story Experience</span>
+  <h1 class="hero-title">The Border's<br><em>Daughter</em></h1>
+  <p class="hero-subtitle">Born between two nations. Raised inside one world. Asked to choose.</p>
+
+  <div class="divider"><span class="divider-mark">✦</span></div>
+
+  <div class="hero-synopsis fade-up fade-up-delay-1">
+    <p>Sandhiya sits alone in a dim room, a Tamil movie flickering before her, her mind somewhere far away — inside a memory that isn't entirely hers. She was born in a prison cell. Her mother died holding her. Her father died drawing the bullets away. She grew up not knowing any of it.</p>
+    <p>On the day of her board exam results, a wrong name changed everything.</p>
+  </div>
+
+  <div class="divider fade-up fade-up-delay-2"><span class="divider-mark">✦</span></div>
+
+  <div class="btn-group fade-up fade-up-delay-3">
+    <a href="{{ url_for('start') }}" class="btn btn-primary">Begin the Story</a>
+    <a href="{{ url_for('analytics') }}" class="btn btn-secondary">View Analytics</a>
+  </div>
+</section>
+
+<section class="home-details fade-up fade-up-delay-4">
+  <div class="home-detail-grid">
+    <div class="home-detail">
+      <span class="detail-label">Chapters</span>
+      <span class="detail-val">6</span>
+    </div>
+    <div class="home-detail">
+      <span class="detail-label">Endings</span>
+      <span class="detail-val">3</span>
+    </div>
+    <div class="home-detail">
+      <span class="detail-label">NLP Tracked</span>
+      <span class="detail-val">Sentiment · Emotion · Character Network</span>
+    </div>
+  </div>
+</section>
+{% endblock %}

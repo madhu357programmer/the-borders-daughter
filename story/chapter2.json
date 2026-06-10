@@ -1,0 +1,17 @@
+{
+  "id": 2,
+  "title": "The Room with No Doctors",
+  "content": "The meeting in Pakistan went smoothly. Too smoothly.\n\nOn the way back to the airport, their convoy was surrounded. Armed soldiers from the shadows. Within minutes — blindfolded, disarmed, separated.\n\nDark rooms. Cold walls. Food once a day. Days became weeks. The Indian Army tried everything. No rescue mission succeeded.\n\nThen one night — her mother went into labor.\n\nNo doctors. No equipment. Just darkness, pain, and fear.\n\nHer father and their friend broke through a weak wooden partition between their cells. Hours of effort. Bleeding hands. Using torn cloth and sheer will, they helped her through it.\n\nIn that freezing room, in silence broken only by whispers of pain —\n\na baby girl was born.\n\nFor a moment, there was peace.\n\nHer mother held the child close. Kissed her gently.\n\nWith a faint smile… she took her last breath.\n\nGrief had no time to settle. That same night, her father made a decision.\n\nThey had to escape.\n\nUsing a rusted metal shard hidden under the floor, they loosened door hinges. Through stolen uniforms, blind spots, a stormy night, a stone thrown down the wrong corridor — they ran.\n\nThrough barbed fences. Across muddy ground. Under gunfire.\n\nUntil the river.\n\nThe thin line between two nations.",
+  "choices": [
+    {
+      "text": "Stay with the father's perspective — feel his impossible choice at the river.",
+      "next": 3,
+      "scores": { "grief": 3, "identity": 2, "patriotism": 1 }
+    },
+    {
+      "text": "Stay with the baby — small, wrapped in cloth, unaware.",
+      "next": 3,
+      "scores": { "grief": 2, "identity": 3, "patriotism": 0 }
+    }
+  ]
+}

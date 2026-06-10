@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ ending.title }}{% endblock %}
+
+{% block content %}
+<div class="ending-wrap fade-up">
+  <header class="ending-header">
+    <span class="ending-label">Your Ending</span>
+    <h1 class="ending-title">{{ ending.name }}</h1>
+  </header>
+
+  <div class="ending-scores fade-up fade-up-delay-1">
+    <div class="ending-score-item">
+      <span class="val">{{ scores.patriotism }}</span>
+      <span class="lbl">Patriotism</span>
+    </div>
+    <div class="ending-score-item">
+      <span class="val">{{ scores.grief }}</span>
+      <span class="lbl">Grief</span>
+    </div>
+    <div class="ending-score-item">
+      <span class="val">{{ scores.identity }}</span>
+      <span class="lbl">Identity</span>
+    </div>
+  </div>
+
+  <div class="story-text fade-up fade-up-delay-2">
+    {% for para in ending.content.split('\n\n') %}
+      {% if para.strip() %}
+        <p>{{ para.strip() }}</p>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <blockquote class="ending-note fade-up fade-up-delay-3">
+    {{ ending.ending_note }}
+  </blockquote>
+
+  <div class="btn-group fade-up fade-up-delay-4">
+    <a href="{{ url_for('start') }}" class="btn btn-primary">Read Again</a>
+    <a href="{{ url_for('analytics') }}" class="btn btn-secondary">View Story Analytics</a>
+  </div>
+</div>
+{% endblock %}

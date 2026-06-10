@@ -1,0 +1,17 @@
+{
+  "id": 6,
+  "title": "The Heroes She Used to Talk About",
+  "content": "Her eyes widened. Her body trembled. Sweat formed on her forehead.\n\nEvery word felt unreal.\n\nThe mission. The capture. The prison. Her birth. Her real parents.\n\nAnd then came the moment that broke her the most.\n\nAll these years, she had spoken with pride about brave officers who sacrificed their lives. She told their stories. Their courage. How they fought. How they died for the country.\n\nNow she realized —\n\nThose stories were about her own parents.\n\nColonel Shreya Shergill. Captain Vinay Shergill.\n\nThe people she admired from a distance were the ones who gave her life.\n\nAnd before she could even process that — another truth. Her case. The court. Her identity.\n\nShe had no nationality.\n\nShe walked out of the hall not knowing where she was going. Sat on a bench outside. Then her eyes fell on something simple — a woman holding her child on her hip, feeding him, adjusting his hair, whispering something softly.\n\nSuch a small moment.\n\nSuch a normal moment.\n\nTo Sandhiya, it felt like everything she had lost.\n\nTears came silently.\n\nHer parents stood a few steps away. Wanting to hold her. Breaking too.\n\nFor two days, she didn't speak to anyone.\n\nOn the third day, she walked to them and asked one thing:\n\n\"Do you love me… for real? Or just because of my father?\"\n\nBefore they could answer — she hugged them.\n\nBecause she had already seen the answer in their eyes.",
+  "choices": [
+    {
+      "text": "\"Her real parents are the ones who raised her.\" — Love is what builds a family.",
+      "next": "endings",
+      "scores": { "identity": 2, "grief": 1, "patriotism": 1 }
+    },
+    {
+      "text": "\"She carries them all — both families, both sacrifices.\" — Hold everything at once.",
+      "next": "endings",
+      "scores": { "identity": 3, "grief": 2, "patriotism": 3 }
+    }
+  ]
+}

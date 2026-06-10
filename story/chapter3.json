@@ -1,0 +1,17 @@
+{
+  "id": 3,
+  "title": "He Turned and Ran Back",
+  "content": "The Pakistani soldiers had caught up.\n\nThere was no more time.\n\nHer father looked at his friend — Shiva Malhotra — who was holding the newborn child, wrapped tightly in cloth.\n\n\"Take her,\" he said. His voice was steady. \"Raise her as your own. Don't let her suffer.\"\n\nShiva hesitated. But there was no choice.\n\nHer father hugged them both. One last time.\n\nThen he turned.\n\nHe ran toward the soldiers — drawing every eye, every gun, every bullet.\n\nOne. Then another. Then another.\n\nHe didn't stop.\n\nUsing those seconds, Shiva jumped into the river, holding the baby above the water. The current was strong. The night was dark. Hope pushed them forward.\n\nOn the other side, the Indian Army found them.\n\nThe baby was rushed to the hospital. Her father's body was carried away by the river — lost to the currents, but never forgotten.\n\nA month later, she was healthy.\n\nBut then the courts got involved. Pakistan claimed the child had been born on their land. The case became international. No final decision could be reached.\n\nSo an unusual verdict was given —\n\nThe child would have no nationality until the age of fifteen.\n\nShiva Malhotra and his wife Raasya became her godparents.\n\nThey named her Sandhiya.",
+  "choices": [
+    {
+      "text": "\"He chose her life over his own. That is love.\" — Accept the sacrifice.",
+      "next": 4,
+      "scores": { "grief": 1, "identity": 2, "patriotism": 3 }
+    },
+    {
+      "text": "\"Why did it have to come to that?\" — Sit with the injustice.",
+      "next": 4,
+      "scores": { "grief": 3, "identity": 1, "patriotism": 0 }
+    }
+  ]
+}

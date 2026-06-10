@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Chapter {{ chapter.id }} — {{ chapter.title }}{% endblock %}
+
+{% block content %}
+<div class="progress-bar-track">
+  <div class="progress-bar-fill" style="width: {{ progress }}%"></div>
+</div>
+
+<header class="chapter-header fade-up">
+  <span class="chapter-num">Chapter {{ chapter.id }} of 6</span>
+  <h1 class="chapter-title">{{ chapter.title }}</h1>
+</header>
+
+<div class="score-panel fade-up fade-up-delay-1">
+  {% set max_score = 18 %}
+  <div class="score-item">
+    <label>Patriotism</label>
+    <div class="score-bar-track">
+      <div class="score-bar-fill patriotism" style="width: {{ [((scores.patriotism / max_score) * 100)|int, 100]|min }}%"></div>
+    </div>
+    <span class="score-value">{{ scores.patriotism }}</span>
+  </div>
+  <div class="score-item">
+    <label>Grief</label>
+    <div class="score-bar-track">
+      <div class="score-bar-fill grief" style="width: {{ [((scores.grief / max_score) * 100)|int, 100]|min }}%"></div>
+    </div>
+    <span class="score-value">{{ scores.grief }}</span>
+  </div>
+  <div class="score-item">
+    <label>Identity</label>
+    <div class="score-bar-track">
+      <div class="score-bar-fill identity" style="width: {{ [((scores.identity / max_score) * 100)|int, 100]|min }}%"></div>
+    </div>
+    <span class="score-value">{{ scores.identity }}</span>
+  </div>
+</div>
+
+<div class="story-text fade-up fade-up-delay-2">
+  {% for para in chapter.content.split('\n\n') %}
+    {% if para.strip() %}
+      <p>{{ para.strip() }}</p>
+    {% endif %}
+  {% endfor %}
+</div>
+
+<div class="choices-section fade-up fade-up-delay-3">
+  <h3>Your Response</h3>
+  <form class="choice-form" method="POST" action="{{ url_for('choose') }}">
+    <input type="hidden" name="chapter_id" value="{{ chapter.id }}">
+    {% for choice in chapter.choices %}
+  <button type="submit" name="choice_index" value="{{ loop.index0 }}" class="choice-btn">
+    {{ choice.text }}
+  </button>
+{% endfor %}
+  </form>
+</div>
+{% endblock %}
